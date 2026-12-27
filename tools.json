@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Reviews per day",
+  "unit": "reviews",
+  "fields": [
+   {
+    "label": "Cards due",
+    "default": 240.0
+   },
+   {
+    "label": "Days",
+    "default": 7.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Retention estimate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Remembered",
+    "default": 86.0
+   },
+   {
+    "label": "Tested",
+    "default": 100.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Study hours to goal",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Topics",
+    "default": 40.0
+   },
+   {
+    "label": "Hours per topic",
+    "default": 2.5
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Weekly study load",
+  "unit": "hours/week",
+  "fields": [
+   {
+    "label": "Sessions per week",
+    "default": 5.0
+   },
+   {
+    "label": "Minutes per session",
+    "default": 45.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Mastery progress",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Topics mastered",
+    "default": 26.0
+   },
+   {
+    "label": "Topics total",
+    "default": 40.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Quiz score gain",
+  "unit": "points",
+  "fields": [
+   {
+    "label": "Score after",
+    "default": 84.0
+   },
+   {
+    "label": "Score before",
+    "default": 67.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Explanation cost",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Explanations",
+    "default": 300.0
+   },
+   {
+    "label": "Tokens each",
+    "default": 700.0
+   },
+   {
+    "label": "Price per 1M (\u20ac)",
+    "default": 1.2
+   }
+  ],
+  "expr": "a*b/1000000*c"
+ },
+ {
+  "name": "Streak repair value",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Streak days",
+    "default": 45.0
+   },
+   {
+    "label": "Missed days",
+    "default": 2.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Cards to create",
+  "unit": "cards",
+  "fields": [
+   {
+    "label": "Topics",
+    "default": 40.0
+   },
+   {
+    "label": "Cards per topic",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Forgetting half-life",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Initial stability (days)",
+    "default": 3.0
+   },
+   {
+    "label": "Reviews done",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Class time saved",
+  "unit": "hours/month",
+  "fields": [
+   {
+    "label": "Students",
+    "default": 28.0
+   },
+   {
+    "label": "Minutes saved each",
+    "default": 20.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Cost per student",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Monthly spend (\u20ac)",
+    "default": 36.0
+   },
+   {
+    "label": "Students",
+    "default": 28.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
